@@ -10,6 +10,8 @@ Remove `themerc-override` from `~/.config/labwc`.
 
 Enable it from `rc.xml` or [**Labwc Tweaks**](https://github.com/labwc/labwc-tweaks).
 
+Reload labwc by running `labwc -r`.
+
 ## Screenshots
 
 <details>
